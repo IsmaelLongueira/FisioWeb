@@ -124,3 +124,103 @@ body {
 .tabla-precios tbody tr:hover {
     background-color: #caf0f8;
 }
+
+/* --- FORMULARIO DE CITA --- */
+.cita {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border: 1px solid #d5e5eb;
+    border-radius: 8px;
+}
+
+.cita h2 {
+    margin-bottom: 10px;
+    color: #333;
+    text-align: center;
+}
+
+.texto-cita {
+    margin-bottom: 25px;
+    color: #555;
+    text-align: center;
+}
+
+.formulario-cita {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    text-align: left;
+}
+
+.campo-formulario label {
+    color: #333;
+    font-weight: bold;
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    background-color: white;
+    color: #333;
+    font: inherit;
+}
+
+.campo-formulario input:focus,
+.campo-formulario select:focus,
+.campo-formulario textarea:focus {
+    border-color: #0077b6;
+    outline: 2px solid #caf0f8;
+}
+
+.campo-completo {
+    grid-column: 1 / -1;
+}
+
+.boton-cita {
+    justify-self: start;
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #0077b6;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-cita:hover {
+    background-color: #023e8a;
+}
+
+.estado-cita {
+    margin: 0;
+    color: #155724;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .cita {
+        margin: 30px 15px;
+        padding: 20px;
+    }
+
+    .formulario-cita {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-completo {
+        grid-column: auto;
+    }
+}

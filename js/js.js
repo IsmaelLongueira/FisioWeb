@@ -21,4 +21,30 @@ tarjetas.forEach(function(tarjeta) {
         alert('Has seleccionado: ' + titulo);
     });
 
-}); 
+});
+
+const formularioCita = document.querySelector('#formulario-cita');
+const fechaCita = document.querySelector('#fecha');
+const estadoCita = document.querySelector('#estado-cita');
+
+const ahora = new Date();
+const fechaLocal = new Date(ahora.getTime() - ahora.getTimezoneOffset() * 60000)
+    .toISOString()
+    .split('T')[0];
+fechaCita.min = fechaLocal;
+
+formularioCita.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const datos = new FormData(formularioCita);
+    const fechaSeleccionada = new Date(datos.get('fecha') + 'T00:00:00');
+    const fechaFormateada = new Intl.DateTimeFormat('es-ES').format(fechaSeleccionada);
+
+    estadoCita.textContent = 'Gracias, ' + datos.get('nombre') + '. Tu solicitud para ' +
+        datos.get('servicio') + ' el ' + fechaFormateada + ' a las ' + datos.get('hora') +
+        ' está lista. Esta web es una demostración y no envía la reserva; contacta con la clínica para confirmarla.';
+});
+
+formularioCita.addEventListener('input', function() {
+    estadoCita.textContent = '';
+});
