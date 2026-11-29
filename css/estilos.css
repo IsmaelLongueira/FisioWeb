@@ -1,0 +1,126 @@
+/* Estilos generales para quitar márgenes por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9ecef;
+}
+
+/* Caja que envuelve toda la página */
+.contenedor-principal {
+    width: 90%;
+    margin: 20px auto;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+/* --- CABECERA Y MENÚ --- */
+.header {
+    background-color: #0077b6; /* Azul tipo clínica/salud */
+    padding: 15px;
+}
+
+.listamenu {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex; /* Pone los enlaces uno al lado del otro */
+    justify-content: center;
+    gap: 25px;
+}
+
+.elementomenu a {
+    color: white;
+    text-decoration: none; /* Quita el subrayado */
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+.elementomenu a:hover {
+    background-color: #023e8a;
+    border-radius: 5px;
+}
+
+/* --- ZONA PRINCIPAL Y TARJETAS --- */
+.main {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.main h1 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Contenedor de las 4 tarjetas */
+.tarjetas {
+    display: flex; /* Coloca las tarjetas en fila */
+    justify-content: space-between;
+    gap: 15px;
+}
+
+/* Estilo de cada tarjeta individual */
+.tarjeta {
+    background-color: #f8f9fa;
+    border: 2px solid #0077b6;
+    border-radius: 8px;
+    padding: 20px;
+    width: 25%; /* Como son 4 tarjetas, cada una ocupa un cuarto */
+}
+
+.tarjeta h3 {
+    margin-bottom: 10px;
+    color: #0077b6;
+}
+
+.tarjeta p {
+    color: #555;
+}
+
+/* --- PIE DE PÁGINA --- */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+/* --- TABLA DE PRECIOS --- */
+.main h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.tabla-precios {
+    width: 80%;
+    margin: 0 auto; /* Centra la tabla */
+    border-collapse: collapse; /* Une los bordes de las celdas para que no se vean dobles */
+    background-color: white;
+}
+
+.tabla-precios th,
+.tabla-precios td {
+    border: 1px solid #ccc;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.tabla-precios th {
+    background-color: #0077b6;
+    color: white;
+}
+
+/* Color alterno en las filas pares para leerla mejor */
+.tabla-precios tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Efecto al pasar el ratón por una fila */
+.tabla-precios tbody tr:hover {
+    background-color: #caf0f8;
+}
